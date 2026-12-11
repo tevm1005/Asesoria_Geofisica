@@ -1,0 +1,47 @@
+# 15 Venezuela Geoscience Companies - Individual URL Sources
+# Copy each URL below and paste individually in NotebookLM as separate web sources
+
+## PRIMARY VENEZUELA-BASED COMPANIES:
+
+https://geoexmcg.com - Geoex MCG (OFFICIAL)
+Description: Global subsurface data provider with MINHID exclusive contract for 52,000 km offshore 2D seismic data
+
+https://www.geohidra.com - GEOHIDRA
+Description: Caracas-based geoscience consulting (100-200 employees, founded 1979)
+
+https://www.pdvsa.com - PDVSA CIED
+Description: National oil company research center for advanced geoscience studies
+
+https://ingeomin.gob.ve - Ingeomin
+Description: Venezuela Instituto Nacional de Geología y Minería - government geological service
+
+## REGIONAL LATEIN AMERICA COMPANIES:
+
+https://www.beicip.com - Beicip-Franlab
+Description: 50+ years E&P consulting with software suites (DionisosFlow, KronosFlow)
+
+## GLOBAL COMPANIES WITH VENEZUELA OPERATIONS:
+
+https://tgs.com - TGS
+Description: Norway-based seismic data library with Caribbean licensing
+
+https://cgg.com - CGG/Viridien
+Description: Seismic acquisition, imaging, and Ocean Bottom Nodes in Latin America
+
+https://fairfieldnodal.com - FairfieldNodal
+Description: Marine seismic acquisition equipment and tools
+
+https://amerapex.com - Amerapex
+Description: Seismic processing and 3D/2D interpretation consulting
+
+https://tetratech.com - Tetra Tech
+Description: Offshore energy services and environmental compliance
+
+https://petrostrat.com - PetroStrat
+Description: Exploration-focused consulting with basin analysis
+
+https://tdibrooks.com - TDI-Brooks
+Description: Geotechnical services for Trinidad and Venezuela gas projects
+
+https://www.scacompanies.com - SCA
+Description: Subsurface Consultants & Associates

@@ -1,0 +1,37 @@
+Sources to import into NotebookLM for Venezuela Geoscience Research
+============================================================
+
+1. Geohidra
+   https://geohidra.com/
+
+2. TRX Consulting
+   https://trscotac.com/servicios/geofisica/
+
+3. INGEOMIN
+   https://ingeomin.com.ve/en/services/
+
+4. Geomatik
+   https://geomatikconsultores.com.ve/en/geofisica/
+
+5. GEODRONE
+   https://geodrone.com.ve/
+
+6. TAUNA
+   https://linkedin.com/company/tauna-geophysical-services
+
+7. INGEOCONSULTA
+   https://ingeoconsulta.com/
+
+8. DRILLING CORP
+   https://drillingcorpca.com/
+
+9. TRX Consulting Main
+   https://www.trxconsulting.com/
+
+10. OTS Latin America
+   https://otslatinamerica.net/
+
+
+Research file: raw_pipeline_data.md (in .opencode/staging/)
+
+Authentication: Google cookies already verified working!

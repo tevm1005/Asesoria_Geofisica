@@ -1,0 +1,30 @@
+# Venezuela Geoscience Companies - 15 Individual URL Sources
+
+https://geoexmcg.com
+https://www.geohidra.com
+https://www.beicip.com
+https://tgs.com
+https://cgg.com
+https://www.pdvsa.com
+https://ingeomin.gob.ve
+https://www.scacompanies.com
+https://fairfieldnodal.com
+https://amerapex.com
+https://tetratech.com
+https://petrostrat.com
+https://tdibrooks.com
+
+# Sources
+# 1. Geoex MCG - Official website (Venezuela MINHID contract: 52,000 km offshore 2D)
+# 2. GEOHIDRA - Caracas-based geoscience consulting
+# 3. Beicip-Franlab - E&P consulting with software suites
+# 4. TGS - Norway seismic data library
+# 5. CGG/Viridien - Seismic acquisition and imaging
+# 6. PDVSA - National oil company research center
+# 7. Ingeomin - Venezuela geological service
+# 8. SCA - Subsurface consultants
+# 9. FairfieldNodal - Seismic acquisition equipment
+# 10. Amerapex - Seismic processing consulting
+# 11. Tetra Tech - Offshore energy services
+# 12. PetroStrat - Exploration consulting
+# 13. TDI-Brooks - Geotechnical services

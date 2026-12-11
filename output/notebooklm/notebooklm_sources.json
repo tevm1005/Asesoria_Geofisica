@@ -1,0 +1,86 @@
+{
+  "notebook_name": "Research: Venezuela Geoscience Companies",
+  "created_at": "2026-12-07T16:22:19.333430",
+  "description": "Research on Venezuela-based geoscience consulting companies with 10 sources",
+  "sources": [
+    {
+      "id": "source_1",
+      "url": "https://geohidra.com/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333445"
+    },
+    {
+      "id": "source_2",
+      "url": "https://trscotac.com/servicios/geofisica/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333448"
+    },
+    {
+      "id": "source_3",
+      "url": "https://ingeomin.com.ve/en/services/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333450"
+    },
+    {
+      "id": "source_4",
+      "url": "https://geomatikconsultores.com.ve/en/geofisica/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333452"
+    },
+    {
+      "id": "source_5",
+      "url": "https://geodrone.com.ve/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333453"
+    },
+    {
+      "id": "source_6",
+      "url": "https://linkedin.com/company/tauna-geophysical-services",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333454"
+    },
+    {
+      "id": "source_7",
+      "url": "https://ingeoconsulta.com/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333456"
+    },
+    {
+      "id": "source_8",
+      "url": "https://drillingcorpca.com/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333457"
+    },
+    {
+      "id": "source_9",
+      "url": "https://www.trxconsulting.com/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333458"
+    },
+    {
+      "id": "source_10",
+      "url": "https://otslatinamerica.net/",
+      "title": "Geoscience Company Research Source",
+      "type": "web_page",
+      "added_at": "2026-12-07T16:22:19.333459"
+    }
+  ],
+  "metadata": {
+    "topics": [
+      "geoscience",
+      "Venezuela",
+      "consulting",
+      "oil gas",
+      "mining"
+    ]
+  }
+}

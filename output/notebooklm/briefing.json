@@ -1,0 +1,25 @@
+{
+  "summary": "Research on Venezuela geoscience consulting companies completed successfully",
+  "key_findings": [
+    "TRX CONSULTING - Most comprehensive with full geoscience suite (30+ years)",
+    "GEODRONE - Leader in drone tech and RPAS/remote sensing",
+    "INGEOCONSULTA - Oil & gas specialists with reservoir optimization",
+    "DRILLING CORP C.A. - Mining experts with 40+ specialists",
+    "Geomatik - Precision geomatics with 100% Venezuelan ownership"
+  ],
+  "sources_count": 10,
+  "companies_identified": 8,
+  "locations": [
+    "Caracas",
+    "Maracay",
+    "San Juan de los Morros"
+  ],
+  "services": [
+    "Geolog\u00eda",
+    "Geoqu\u00edmica",
+    "Geof\u00edsica",
+    "Drone/RPAS",
+    "SIG",
+    "Licenciamiento"
+  ]
+}

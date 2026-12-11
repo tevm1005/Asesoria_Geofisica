@@ -1,37 +1,49 @@
 Sources to import into NotebookLM for Venezuela Geoscience Research
 ============================================================
 
-1. Geohidra
+1. Geoex MCG
+   https://geoexmcg.com
+
+2. GEOHIDRA
    https://geohidra.com/
 
-2. TRX Consulting
-   https://trscotac.com/servicios/geofisica/
+3. Beicip-Franlab
+   https://www.beicip.com
 
-3. INGEOMIN
+4. TGS
+   https://www.tgs.com
+
+5. CGG/Viridien
+   https://www.cgg.com
+   https://www.viridiengroup.com
+
+6. PDVSA
+   https://www.pdvsa.com
+
+7. Ingeomin
    https://ingeomin.com.ve/en/services/
 
-4. Geomatik
-   https://geomatikconsultores.com.ve/en/geofisica/
+8. SCA
+   https://www.scacompanies.com
 
-5. GEODRONE
-   https://geodrone.com.ve/
+9. FairfieldNodal
+   https://www.fairfieldnodal.com
 
-6. TAUNA
-   https://linkedin.com/company/tauna-geophysical-services
+10. Amerapex
+    https://www.amerapex.com
 
-7. INGEOCONSULTA
-   https://ingeoconsulta.com/
+11. Tetra Tech
+    https://www.tetratech.com
 
-8. DRILLING CORP
-   https://drillingcorpca.com/
+12. PetroStrat
+    https://petrostrat.com
 
-9. TRX Consulting Main
-   https://www.trxconsulting.com/
-
-10. OTS Latin America
-   https://otslatinamerica.net/
+13. TDI-Brooks
+    https://www.tdi-bi.com
 
 
 Research file: raw_pipeline_data.md (in .opencode/staging/)
 
 Authentication: Google cookies already verified working!
+
+Total: 13 companies, 28 research sources

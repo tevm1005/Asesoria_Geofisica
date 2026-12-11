@@ -1,25 +1,42 @@
 {
   "summary": "Research on Venezuela geoscience consulting companies completed successfully",
   "key_findings": [
-    "TRX CONSULTING - Most comprehensive with full geoscience suite (30+ years)",
-    "GEODRONE - Leader in drone tech and RPAS/remote sensing",
-    "INGEOCONSULTA - Oil & gas specialists with reservoir optimization",
-    "DRILLING CORP C.A. - Mining experts with 40+ specialists",
-    "Geomatik - Precision geomatics with 100% Venezuelan ownership"
+    "Geoex MCG - Venezuelan geoscience company specializing in seismic data acquisition and processing",
+    "GEOHIDRA - Venezuelan geophysical consulting company",
+    "Beicip-Franlab - International oilfield services company",
+    "TGS - Global geophysical data company",
+    "CGG/Viridien - Seismic acquisition and processing (now Viridien)",
+    "PDVSA - Venezuela state oil company with geoscience division",
+    "Ingeomin - Venezuelan government geological survey",
+    "SCA - Subsurface consulting for upstream oil & gas",
+    "FairfieldNodal - Seismic acquisition systems",
+    "Amerapex - International geoscience services",
+    "Tetra Tech - Environmental and geoscience consulting",
+    "PetroStrat - Geological assessment services",
+    "TDI-Brooks - Geocontractor with Venezuela experience"
   ],
-  "sources_count": 10,
-  "companies_identified": 8,
+  "sources_count": 28,
+  "companies_identified": 13,
   "locations": [
+    "Venezuela",
     "Caracas",
-    "Maracay",
-    "San Juan de los Morros"
+    "Maracay"
   ],
   "services": [
-    "Geolog\u00eda",
-    "Geoqu\u00edmica",
-    "Geof\u00edsica",
+    "Geología",
+    "Geoquímica",
+    "Geofísica",
     "Drone/RPAS",
     "SIG",
-    "Licenciamiento"
-  ]
+    "Licenciamiento",
+    "Seismic data acquisition",
+    "Reservoir engineering",
+    "Environmental consulting",
+    "Geotechnical consulting"
+  ],
+  "vietnam_companies": {
+    "regional_focus": "Venezuela",
+    "key_providers": 4,
+    "international_with_venezuela_presence": 9
+  }
 }

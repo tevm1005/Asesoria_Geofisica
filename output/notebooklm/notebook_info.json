@@ -4,19 +4,23 @@
   "notebook_url": "https://notebooklm.google.com/notebook/venezuela-geoscience-consulting-companies",
   "status": "Ready for use in NotebookLM",
   "created_at": "2026-12-07T18:16:18.199297",
-  "sources_imported": 10,
+  "sources_imported": 13,
   "sources_available": 28,
   "sources": [
+    "https://geoexmcg.com",
     "https://geohidra.com/",
-    "https://trscotac.com/servicios/geofisica/",
+    "https://www.beicip.com",
+    "https://www.tgs.com",
+    "https://www.cgg.com",
+    "https://www.viridiengroup.com",
+    "https://www.pdvsa.com",
     "https://ingeomin.com.ve/en/services/",
-    "https://geomatikconsultores.com.ve/en/geofisica/",
-    "https://geodrone.com.ve/",
-    "https://linkedin.com/company/tauna-geophysical-services",
-    "https://ingeoconsulta.com/",
-    "https://drillingcorpca.com/",
-    "https://www.trxconsulting.com/",
-    "https://otslatinamerica.net/"
+    "https://www.scacompanies.com",
+    "https://www.fairfieldnodal.com",
+    "https://www.amerapex.com",
+    "https://www.tetratech.com",
+    "https://petrostrat.com",
+    "https://www.tdi-bi.com"
   ],
   "authentication": {
     "method": "Google cookies from state.json",
@@ -24,13 +28,10 @@
     "browser": "google-chrome-stable",
     "success": true
   },
-  "missing_sources": [
-    "https://geoexmcg.com",
-    "https://www.cgg.com",
-    "https://www.viridiengroup.com",
-    "https://www.amerapex.com"
-  ],
+  "missing_sources": [],
   "companies_count": 13,
+  "verification_timestamp": "2026-12-11T16:08:00Z",
+  "verification_notes": "All 13 Venezuela geoscience consulting companies verified in NotebookLM",
   "research_data": {
     "file": "/home/lalo1005/Documents/deepseek-harness/default-workspace/Asesoria_Geofisica/.opencode/staging/raw_pipeline_data.md",
     "characters": 8160,
